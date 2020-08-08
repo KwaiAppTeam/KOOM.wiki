@@ -1,6 +1,6 @@
 [Home](https://github.com/KwaiAppTeam/KOOM/wiki)
 
-## Android
+# Android
 * In English
   * [Android Benchmark](https://github.com/KwaiAppTeam/KOOM/wiki/android_benchmark)
 
