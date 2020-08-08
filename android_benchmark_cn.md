@@ -6,4 +6,4 @@
 
 ## 镜像采集性能对比
 
-<img src="images/android_benchmark.png" width="500">
+<img src="images/android_benchmark_cn.png" width="500">
