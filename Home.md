@@ -17,7 +17,7 @@ It is a **fast**, **reliable**, **easy-to-use** mobile online memory monitoring 
 
 ```gradle
 dependencies {
-    implementation 'com.kwai.koom:java-oom:1.0.0'
+    implementation 'com.kwai.koom:java-oom:1.0.3'
 }
 ```
 
