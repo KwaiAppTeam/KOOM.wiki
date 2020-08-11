@@ -34,3 +34,13 @@ public void customLogger() {
     });
 }
 ```
+
+### Manually Dump Hprof
+
+```
+//Example of dump hprof directly
+public void customDump() {
+  //Same with StandardHeapDumper StripHprofHeapDumper
+  new ForkJvmHeapDumper().dump("absolute-path");
+}
+```
