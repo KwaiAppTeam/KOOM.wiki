@@ -11,7 +11,7 @@ public void customConfig() {
 }
 ```
 
-### Set a custom logger.
+### Setting custom logger
 
 ```
 //Example of how to set custom logger.
