@@ -1,0 +1,1 @@
+Supports from Android 5.0 to 10.0
