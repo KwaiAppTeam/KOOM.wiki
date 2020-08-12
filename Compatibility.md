@@ -16,3 +16,5 @@
 | ------------- | ------------- |
 | armeabi  | Yes  |
 | armeabi-v7a  | Yes  |
+| arm64-v8a  | Yes  |
+
