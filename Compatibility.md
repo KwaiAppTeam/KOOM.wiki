@@ -17,4 +17,8 @@
 | armeabi  | Yes  |
 | armeabi-v7a  | Yes  |
 | arm64-v8a  | Yes  |
+| x86  | No  |
 
+### Android Library
+| androidx  | Yes  |
+| Android Support Library | NO  |
