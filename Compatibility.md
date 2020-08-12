@@ -1,1 +1,18 @@
-Supports from Android 5.0 to 10.0
+### Version
+
+| Version | Supported |
+| ------------- | ------------- |
+| Android L  | Yes  |
+| Android M  | Yes  |
+| Android N  | Yes  |
+| Android O  | Yes  |
+| Android P  | Yes  |
+| Android Q  | Yes  |
+| Android R  | Not now  |
+
+### Abi
+
+| abi | Supported |
+| ------------- | ------------- |
+| armeabi  | Yes  |
+| armeabi-v7a  | Yes  |
