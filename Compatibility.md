@@ -20,5 +20,7 @@
 | x86  | No  |
 
 ### Android Library
+| Library  | Supported  |
+| ------------- | ------------- |
 | androidx  | Yes  |
 | Android Support Library | NO  |
