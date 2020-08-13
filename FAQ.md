@@ -11,5 +11,5 @@
 
 #### 了解触发机制
 
-* HeapDump触发，默认策略是虚拟机堆占用连续3次超过阈值且保持递增
+* HeapDump触发，默认策略是虚拟机堆占用连续3次超过阈值且保持递增，[自定义参考](https://github.com/KwaiAppTeam/KOOM/wiki/Advanced-Custom-Feature)
 * 检查heap_analysis进程日志，正常情况下应该有3个过程，`build index`,`start find leaks`,`findPath`
