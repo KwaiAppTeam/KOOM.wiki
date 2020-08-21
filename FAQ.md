@@ -1,4 +1,4 @@
-### 默认cache目录的文件怎么取出？
+### 默认cache目录的报告文件怎么取出？
 
 ```shell
 adb shell run-as com.kwai.koom.demo
