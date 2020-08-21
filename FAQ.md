@@ -7,10 +7,12 @@ run-as com.kwai.koom.demo
 
 cd cache
 
+# reportfile改为实际文件名
 cp reportfile /sdcard
 
 exit
 
+# ~/mydir改为实际路径
 adb pull /sdcard/reportfile ~/mydir
 ```
 
