@@ -1,3 +1,15 @@
+### 默认cache目录的文件怎么取出？
+
+```shell
+adb shell run-as com.kwai.koom.demo
+
+cd cache
+
+cp reportfile /sdcard
+
+adb pull /sdcard/filename ~/mydir
+```
+
 ### 为什么没有报告生成？
 
 首先查看日志有无明显报错
