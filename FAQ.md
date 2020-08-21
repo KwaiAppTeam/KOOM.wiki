@@ -7,7 +7,7 @@ cd cache
 
 cp reportfile /sdcard
 
-adb pull /sdcard/filename ~/mydir
+adb pull /sdcard/reportfile ~/mydir
 ```
 
 ### 为什么没有报告生成？
