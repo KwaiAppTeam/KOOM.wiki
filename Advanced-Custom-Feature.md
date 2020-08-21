@@ -44,3 +44,9 @@ public void customDump() {
   new ForkJvmHeapDumper().dump("absolute-path");
 }
 ```
+
+### Custom KOOM root dir
+public void customRootDir() {
+  //Be careful with case when res is false which means dir is not valid.
+  boolean res = KOOM.getInstance().setRootDir(this.getCacheDir().getAbsolutePath());
+}
