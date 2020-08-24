@@ -1,3 +1,11 @@
+### KOOM的后续规划是什么？
+
+依照优先级排序：
+* Android fd/thread
+* Android Native OOM
+* iOS OOM
+* Flutter OOM
+
 ### 默认cache目录的报告文件怎么取出？
 
 ```shell
