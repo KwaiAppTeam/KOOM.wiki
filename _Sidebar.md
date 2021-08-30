@@ -2,13 +2,12 @@
 
 # Android
 * In English
-  * [Android Benchmark](https://github.com/KwaiAppTeam/KOOM/wiki/android_benchmark)
-  * [Android Compatibility](https://github.com/KwaiAppTeam/KOOM/wiki/Compatibility)
-  * [Advanced Custom Feature](https://github.com/KwaiAppTeam/KOOM/wiki/Advanced-Custom-Feature)
-  * [FAQ](https://github.com/KwaiAppTeam/KOOM/wiki/FAQ)
+  * [Java Leak Monitor](https://github.com/KwaiAppTeam/KOOM/blob/dev/koom-2.0-base/koom-java-leak/README.md)
+  * [Native Leak Monitor](https://github.com/KwaiAppTeam/KOOM/tree/dev/koom-2.0-base/koom-thread-leak)
+  * [Thread Leak Monitor](https://github.com/KwaiAppTeam/KOOM/blob/dev/koom-2.0-base/koom-native-leak/README.md)
 
 * 中文
-  * [Android 性能对比](https://github.com/KwaiAppTeam/KOOM/wiki/android_benchmark_cn)
-  * [兼容性](https://github.com/KwaiAppTeam/KOOM/wiki/Compatibility)
-  * [自定义功能](https://github.com/KwaiAppTeam/KOOM/wiki/Advanced-Custom-Feature)
-  * [FAQ](https://github.com/KwaiAppTeam/KOOM/wiki/FAQ)
+  * [Java监控](https://github.com/KwaiAppTeam/KOOM/blob/dev/koom-2.0-base/koom-java-leak/README.zh-CN.md)
+  * [Native监控](https://github.com/KwaiAppTeam/KOOM/blob/dev/koom-2.0-base/koom-thread-leak/README.zh-CN.md)
+  * [Thread监控](https://github.com/KwaiAppTeam/KOOM/blob/dev/koom-2.0-base/koom-native-leak/README.zh-CN.md)
+ 
