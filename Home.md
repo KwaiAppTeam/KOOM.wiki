@@ -1,82 +1,26 @@
-KOOM is a OOM killer on moblile platform by Kwai.
+# KOOM
+An OOM killer on mobile platform by Kwai. 
 
-It is a **fast**, **reliable**, **easy-to-use** mobile online memory monitoring solution，and has solved a large number of OOM issues in the Kwai application. It's currently available on **Android**.
+中文版本请参看[这里](README.zh-CN.md)
 
-# KOOM for Android
+## Introduction
+
+KOOM creates a mobile high performance online memory monitoring solution，which supplies a detailed report when OOM related problems are detected, and has solved a large number of OOM issues in the Kwai application. It's currently available on **Android**.
+
+With the increasing complexity of mobile terminal business logic and the gradual popularity of scenarios with high memory requirements such as 4K codec and AR magic watch, the OOM problem has become the number one problem in the stability management of the Kuaishou client. 
+In the daily version iteration process, OOM surges occasionally occur, and the online environment is very complicated. There are thousands of AB experiments. Pre-prevention and post-recovery cannot be achieved. Therefore, high-performance online memory monitoring solutions are urgently needed.
+
+So how should OOM governance be built? At present, KOOM has the capability of monitoring leakage of Java Heap/Native Heap/Thread, and will build multi-dimensional and multi-business scenarios monitoring in the future.
 
 ## Features
 
-* **Fast**. KOOM blocks the application less than 100ms by forking child process to dump hprof, it also has an efficient leak detect module and a fast hprof analysis module.
-* **Reliable**. KOOM's performance and stability have withstood the test of hundreds of millions of  number of users and devices.
-* **Easy-to-use**. You just need to init KOOM,  and it will take care of other things for you.
-
-
-## Getting started
-
-### Gradle dependencies
-
-```gradle
-dependencies {
-    implementation 'com.kwai.koom:java-oom:${latest-version}'
-}
-```
-
-### Quick Tutorial
-
-You can setup KOOM as soon as you want to start memory monitoring, to setup on App startup, you can do like this:
-
-```Java
-public class KOOMApplication extends Application {
-
-    @Override
-    public void onCreate() {
-        super.onCreate();
-        KOOM.init(this);
-    }
-
-}
-```
-
-### Java-oom Heap Report
-
-When the java heap is over the threshold by heap monitor, the heap dump and heap analysis is triggered then.
-
-A java-oom heap report will be generated when heap analysis done.
-
-Find a time to get the report manually.
-
-```Java
-public void getReportManually() {
-    File reportDir = new File(KOOM.getInstance().getReportDir());
-    for (File report : reportDir.listFiles()) {
-        // Upload the report or do something else.
-    }
-}
-```
-
-Or set a listener to listen and get the report file status.
-
-```Java
-public void listenReportGenerateStatus() {
-    KOOM.getInstance().setHeapReportUploader(file -> {
-        // Upload the report or do something else.
-        // File is deleted automatically when callback is done by default.
-    });
-}
-```
-
-## License
-
-KOOM is under the Apache license 2.0. For details check out the [LICENSE](./LICENSE).
-
-## Change Log
-
-Check out the [CHANGELOG.md](./CHANGELOG.md) for details of change history.
-
-## Contributing
-
-If you are interested in contributing, check out the [CONTRIBUTING.md](./CONTRIBUTING.md)
-
-## FAQ & Feedback
-
-Welcome report [issues](https://github.com/KwaiAppTeam/KOOM/issues) or contact us.
+### Java Leak Monitor
+- The `koom-java-leak` module is used for Java Heap leak monitoring: it uses the Copy-on-write 
+mechanism to fork the child process dump Java Heap, which solves the problem.
+The app freezes for a long time during the dump. For details, please refer to [here](./koom-java-leak/README.md)
+### Native Leak Monitor
+- The `koom-native-leak` module is a Native Heap leak monitoring solution: use the [Tracing garbage collection](https://en.wikipedia.org/wiki/Tracing_garbage_collection) mechanism to analyze the entire Native Heap, and directly output the leaked memory information like: size/Allocating stacks/etc.; 
+  greatly reduces the cost of analyzing and solving memory leaks for business students. For details, please refer to [here](./koom-native-leak/README.md)
+### Thread Leak Monitor
+- The `koom-thread-leak` module is used for Thread leak monitoring: it hooks the life cycle 
+  function of the thread, and periodically reports the leaked thread information. For details, please refer to [here](./koom-thread-leak/README.md)
